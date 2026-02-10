@@ -1,0 +1,18 @@
+{
+    "name": "x-1915979-employee-lea",
+    "version": "1.0.0",
+    "description": "[BUILD AGENT GENERATED]:  A comprehensive leave management system that allows employees to submit leave requests, managers to approve or deny requests, and HR to track and manage employee leave balances and policies.",
+    "license": "UNLICENSED",
+    "scripts": {
+        "build": "now-sdk build",
+        "deploy": "now-sdk install",
+        "transform": "now-sdk transform",
+        "types": "now-sdk dependencies"
+    },
+    "devDependencies": {
+        "@servicenow/sdk": "4.2.0",
+        "@servicenow/glide": "26.0.1",
+        "eslint": "8.50.0",
+        "@servicenow/eslint-plugin-sdk-app-plugin": "4.2.0"
+    }
+}

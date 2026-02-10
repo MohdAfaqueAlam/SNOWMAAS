@@ -1,0 +1,10 @@
+//Employee Leave Management System - Main Index
+import './tables/leave-type.now.ts'
+import './tables/leave-request.now.ts'
+import './tables/leave-balance.now.ts'
+import './roles/leave-roles.now.ts'
+import './business-rules/calculate-days.now.ts'
+import './business-rules/validate-leave.now.ts'
+import './acls/leave-acls.now.ts'
+import './ui-actions/leave-actions.now.ts'
+import './records/leave-types.now.ts'
